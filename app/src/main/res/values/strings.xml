@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Memo</string>
+    <string name="Steps">Steps</string>
+    <string name="enter_step">Please input your Steps.</string>
+    <string name="mood">Mood</string>
+    <string name="Energic">Energic</string>
+    <string name="Normal">Normal</string>
+    <string name="Tired">Tired</string>
+    <string name="remark">Remark:</string>
+    <string name="enter_remark">Please input your remark.</string>
+</resources>
